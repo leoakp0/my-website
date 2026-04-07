@@ -1,885 +1,841 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta name="google-site-verification" content="0GqiBh0k1j-whScx2wvqs_A6idfhOg0ryEGf9FMhrHc" />
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ram Classes offers affordable, high-quality offline coaching in Jalgaon for students from Class 1st to 5th." />
+  <meta name="keywords" content="Ram Classes, Jalgaon tuition, class 1 to 5 coaching, affordable tuition Jalgaon" />
+  <meta name="author" content="Ram Class Team" />
+  <meta property="og:title" content="Ram Classes | Offline Coaching in Jalgaon" />
+  <meta property="og:description" content="Personalized offline tuition for primary school students in Jalgaon." />
+  <meta property="og:url" content="https://ramclass.netlify.app" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ram Classes | Coaching for Class 1st to 5th" />
+  <meta name="twitter:description" content="Affordable and focused coaching for students in Jalgaon." />
+  <link rel="icon" href="/icons8-archer-96.ico" type="image/x-icon" />
+  <title>Ram Classes | Bachpan Ki Padhai, Future Ki Tayari</title>
 
-    <meta name="description" content="Ram Class offers affordable, high-quality offline coaching in Jalgaon for students from Class 1st to 5th. Experienced teachers, personal attention, and strong foundation building." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
 
-    <meta name="keywords" content="Ram Class, offline coaching Jalgaon, tuition for class 1 to 5, affordable tuition Jalgaon, best tuition Jalgaon, Jalgaon primary school coaching, class 1 coaching, class 2 coaching, class 3 tuition Jalgaon, class 4 tuition, class 5 coaching Jalgaon, low cost tuition Jalgaon, kids tuition Jalgaon, school tuition Jalgaon, personal tuition Jalgaon, best tuition center for kids Jalgaon, Jalgaon tuition class"
-    />
+  <style>
+    :root {
+      --bg: #f4f8f6;
+      --surface: #ffffff;
+      --surface-soft: #edf6f2;
+      --text: #10221c;
+      --muted: #4c655c;
+      --brand: #0e8a74;
+      --brand-dark: #086b59;
+      --accent: #f4a53f;
+      --shadow: 0 20px 45px rgba(16, 34, 28, 0.12);
+      --radius-lg: 24px;
+      --radius-md: 16px;
+    }
 
-    <meta name="author" content="Ram Class Team" />
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-    <!-- Open Graph / Facebook -->
-    <meta property="og:title" content="Ram Class – Affordable Offline Coaching in Jalgaon for Classes 1st to 5th" />
-    <meta property="og:description" content="Join Ram Class for personalized and affordable offline tuition for primary school students in Jalgaon." />
-    <meta property="og:url" content="https://ramclass.netlify.app" />
-    <meta property="og:type" content="website" />
+    html {
+      scroll-behavior: smooth;
+    }
 
-    <!-- Twitter -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Ram Class – Coaching for Class 1st to 5th in Jalgaon" />
-    <meta name="twitter:description" content="Affordable offline coaching for students of Class 1 to 5 in Jalgaon. Strong foundation, expert teaching." />
+    body {
+      font-family: "Manrope", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 5% 0%, #d6efe5 0, transparent 40%),
+        radial-gradient(circle at 100% 10%, #ffe9c7 0, transparent 30%),
+        var(--bg);
+      line-height: 1.5;
+    }
 
-    <!-- Favicon -->
-    <link rel="icon" href="/icons8-archer-96.ico" type="image/x-ico">
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, calc(100% - 2.5rem));
+      margin: 0 auto;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(8px);
+      background: rgba(244, 248, 246, 0.9);
+      border-bottom: 1px solid rgba(14, 138, 116, 0.12);
+    }
+
+    .nav-wrap {
+      min-height: 78px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-family: "Sora", sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--brand), #25b096);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 22px rgba(14, 138, 116, 0.35);
+      font-size: 0.95rem;
+    }
+
+    .desktop-nav {
+      display: flex;
+      gap: 1.35rem;
+      font-size: 0.95rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--brand);
+    }
+
+    .mobile-toggle {
+      display: none;
+      border: 0;
+      background: transparent;
+      font-size: 1.3rem;
+      color: var(--brand-dark);
+      cursor: pointer;
+    }
+
+    .mobile-nav {
+      display: none;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.75rem;
+      padding: 0 0 1rem;
+    }
+
+    .mobile-nav a {
+      padding: 0.7rem 0.8rem;
+      background: #fff;
+      border-radius: 12px;
+      color: var(--muted);
+      font-weight: 600;
+      border: 1px solid #deebe5;
+    }
+
+    .hero {
+      padding: clamp(3.5rem, 6vw, 6rem) 0 4.5rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 2rem;
+      align-items: stretch;
+    }
+
+    .hero-main {
+      background: linear-gradient(155deg, #0f9f84, #0c7a66 62%, #0a6756);
+      color: #fff;
+      border-radius: var(--radius-lg);
+      padding: clamp(1.6rem, 4vw, 3rem);
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-main::after {
+      content: "";
+      position: absolute;
+      inset: auto -40px -110px auto;
+      width: 230px;
+      height: 230px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 255, 255, 0.32) 0, transparent 62%);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      border-radius: 999px;
+      padding: 0.45rem 0.8rem;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 1rem;
+    }
+
+    h1 {
+      font-family: "Sora", sans-serif;
+      font-size: clamp(1.95rem, 4.5vw, 3.2rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      max-width: 15ch;
+    }
+
+    .hero-main p {
+      margin-top: 1.1rem;
+      max-width: 56ch;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 1.06rem;
+    }
+
+    .hero-actions {
+      margin-top: 1.7rem;
+      display: flex;
+      gap: 0.8rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: 0;
+      border-radius: 999px;
+      padding: 0.82rem 1.2rem;
+      font-weight: 700;
+      font-size: 0.94rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-primary {
+      background: #fff;
+      color: var(--brand-dark);
+      box-shadow: 0 10px 24px rgba(5, 39, 31, 0.22);
+    }
+
+    .btn-outline {
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.52);
+      background: transparent;
+    }
+
+    .hero-side {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border-radius: var(--radius-md);
+      padding: 1.2rem;
+      border: 1px solid #d8ebe3;
+      box-shadow: 0 14px 30px rgba(16, 34, 28, 0.08);
+      animation: rise 0.7s ease both;
+    }
+
+    .hero-card:nth-child(2) {
+      animation-delay: 0.12s;
+    }
+
+    .hero-card h3 {
+      font-size: 1.02rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .hero-card p {
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .stats {
+      margin-top: 1.25rem;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.7rem;
+    }
+
+    .stat {
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 14px;
+      padding: 0.8rem;
+      text-align: center;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.45rem;
+      font-family: "Sora", sans-serif;
+      margin-bottom: 0.2rem;
+    }
+
+    section {
+      padding: 4.6rem 0;
+    }
+
+    .section-top {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    h2 {
+      font-family: "Sora", sans-serif;
+      font-size: clamp(1.45rem, 3.6vw, 2.3rem);
+      line-height: 1.17;
+      letter-spacing: -0.02em;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      max-width: 64ch;
+    }
+
+    .about-grid,
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.4rem;
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid #dbece6;
+      border-radius: var(--radius-md);
+      box-shadow: 0 14px 28px rgba(16, 34, 28, 0.08);
+      padding: 1.2rem;
+    }
+
+    .about-photo {
+      border-radius: var(--radius-md);
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      object-fit: cover;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 1rem;
+    }
+
+    .chip {
+      font-size: 0.87rem;
+      border-radius: 999px;
+      padding: 0.42rem 0.75rem;
+      background: var(--surface-soft);
+      color: #0d4d40;
+      border: 1px solid #cfe6de;
+      font-weight: 700;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: var(--radius-md);
+      border: 1px solid #d9ebe4;
+      padding: 1rem;
+      box-shadow: 0 10px 25px rgba(16, 34, 28, 0.07);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .icon-wrap {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      color: var(--brand-dark);
+      background: #dbf3ed;
+      margin-bottom: 0.7rem;
+    }
+
+    .card h3 {
+      margin-bottom: 0.42rem;
+      font-size: 1.03rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .subjects {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-top: 1rem;
+    }
+
+    .subject {
+      background: #fff;
+      border: 1px solid #d7e8e1;
+      border-radius: 14px;
+      padding: 0.88rem;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      color: #24594f;
+      font-weight: 700;
+    }
+
+    .subject i {
+      color: var(--accent);
+    }
+
+    .testimonial-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.9rem;
+      margin-top: 1.1rem;
+    }
+
+    .quote {
+      background: linear-gradient(170deg, #fff 0, #f5fbf8 100%);
+      border: 1px solid #d9ece4;
+      border-radius: 16px;
+      padding: 1rem;
+      color: #254e45;
+      font-size: 0.95rem;
+    }
+
+    .quote .meta {
+      margin-top: 0.7rem;
+      font-size: 0.86rem;
+      color: #4f6a62;
+      font-weight: 700;
+    }
+
+    .contact-grid .panel {
+      min-height: 100%;
+    }
+
+    .address-block p {
+      color: var(--muted);
+      margin: 0.6rem 0 1rem;
+      font-weight: 600;
+    }
+
+    .map-switch {
+      margin-top: 1rem;
+      display: inline-flex;
+      border: 1px solid #cfe3dc;
+      border-radius: 999px;
+      background: #fff;
+      padding: 0.2rem;
+      gap: 0.2rem;
+    }
+
+    .map-btn {
+      border: 0;
+      background: transparent;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--muted);
+      padding: 0.45rem 0.75rem;
+      cursor: pointer;
+    }
+
+    .map-btn.active {
+      background: #0d8b74;
+      color: #fff;
+    }
+
+    .map-frame {
+      width: 100%;
+      min-height: 300px;
+      border: 0;
+      border-radius: 14px;
+      margin-top: 1rem;
+      box-shadow: 0 10px 24px rgba(16, 34, 28, 0.12);
+    }
+
+    .map-note {
+      margin-top: 1rem;
+      display: none;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .footer {
+      border-top: 1px solid #d7e7e1;
+      padding: 1.4rem 0 2.2rem;
+      color: #4e655e;
+      font-size: 0.9rem;
+    }
+
+    .socials {
+      display: flex;
+      gap: 0.6rem;
+      margin-top: 1rem;
+    }
+
+    .socials a {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      border: 1px solid #d1e4dd;
+      background: #fff;
+      color: #2d5f55;
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .socials a:hover {
+      transform: translateY(-2px);
+      background: #ebf7f2;
+    }
+
+    [data-reveal] {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    [data-reveal].visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes rise {
+      from {
+        opacity: 0;
+        transform: translateY(15px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 990px) {
+      .desktop-nav { display: none; }
+      .mobile-toggle { display: inline-flex; }
+      .mobile-nav.show { display: grid; }
+      .hero-grid,
+      .about-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .subjects {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .testimonial-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 620px) {
+      .container {
+        width: min(1120px, calc(100% - 1.25rem));
+      }
+      .cards {
+        grid-template-columns: 1fr;
+      }
+      .hero {
+        padding-top: 2.6rem;
+      }
+      .stats {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
-<title>Ram Classes - Bachpan Ki Padhai, Future Ki Tayari</title>
-<link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
-<style>
-    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
-        
-        body {
-            font-family: 'Poppins', sans-serif;
-            background-color: #f9f9f9;
-            scroll-behavior: smooth;
-        }
-        
-        .hero {
-            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://media.nature.com/lw767/magazine-assets/d41586-022-00154-y/d41586-022-00154-y_20066308.jpg');
-            background-size: cover;
-            background-position: center;
-            background-attachment: fixed;
-        }
-        
-        .feature-card {
-            transition: all 0.3s ease;
-            transform-style: preserve-3d;
-        }
-        
-        .feature-card:hover {
-            transform: translateY(-10px) rotateX(5deg);
-            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
-        }
-        
-        .testimonial-card {
-            transition: all 0.3s ease;
-        }
-        
-        .testimonial-card:hover {
-            transform: scale(1.03);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
-        }
-        
-        .floating {
-            animation: floating 3s ease-in-out infinite;
-        }
-        
-        @keyframes floating {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-15px); }
-            100% { transform: translateY(0px); }
-        }
-        
-        .pulse {
-            animation: pulse 2s infinite;
-        }
-        
-        @keyframes pulse {
-            0% { transform: scale(1); }
-            50% { transform: scale(1.05); }
-            100% { transform: scale(1); }
-        }
-        
-        .mobile-menu {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.3s ease-out;
-        }
-        
-        .mobile-menu.active {
-            max-height: 500px;
-        }
-        
-        .progress-container {
-            width: 100%;
-            height: 6px;
-            background: #e0e0e0;
-            position: fixed;
-            top: 0;
-            left: 0;
-            z-index: 100;
-        }
-        
-        .progress-bar {
-            height: 6px;
-            background: #f59e0b;
-            width: 0%;
-            transition: width 0.1s;
-        }
-        
-        .subject-icon {
-            transition: all 0.3s ease;
-        }
-        
-        .subject-icon:hover {
-            transform: scale(1.2) rotate(10deg);
-        }
-        
-        .back-to-top {
-            position: fixed;
-            bottom: 30px;
-            right: 30px;
-            width: 50px;
-            height: 50px;
-            background-color: #f59e0b;
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            cursor: pointer;
-            opacity: 0;
-            visibility: hidden;
-            transition: all 0.3s ease;
-            z-index: 99;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
-        }
-        
-        .back-to-top.active {
-            opacity: 1;
-            visibility: visible;
-        }
-        
-        .back-to-top:hover {
-            background-color: #d97706;
-            transform: translateY(-3px);
-        }
-</style>
-
-<style>
-    .scroll-banner {
-                width: 100%;
-                overflow: hidden;
-                white-space: nowrap;
-                background-color: #f0f8ff;
-                border: 2px solid #007bff;
-                padding: 10px 0;
-              }
-            
-              .scroll-banner h1 {
-                display: inline-block;
-                padding-left: 100%;
-                animation: scroll-left 8s linear infinite;
-                font-size: 1.5em;
-                color: #007bff;
-              }
-            
-              @keyframes scroll-left {
-                0% {
-                  transform: translateX(-100%);
-                }
-                100% {
-                  transform: translateX(100%);
-                }
-              }
-</style>
-</head>
-
 <body>
-    <!-- Progress Bar -->
-    <div class="progress-container">
-        <div class="progress-bar" id="progressBar"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#home" class="brand" aria-label="Ram Classes Home">
+        <span class="brand-badge">RC</span>
+        <span>Ram Classes</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#highlights">Why Us</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#location">Location</a>
+      </nav>
+      <button class="mobile-toggle" id="menu-toggle" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
     </div>
-
-    <!-- Back to Top Button -->
-    <div class="back-to-top" id="backToTop">
-        <i class="fas fa-arrow-up"></i>
+    <div class="container mobile-nav" id="mobile-nav">
+      <a href="#about">About</a>
+      <a href="#highlights">Why Us</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#location">Location</a>
     </div>
+  </header>
 
-    <!-- Header -->
-
-    <header class="bg-white shadow-sm sticky top-0 z-50">
-        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
-            <div class="flex items-center">
-                <div class="w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center text-white font-bold text-xl mr-3 animate__animated animate__bounceIn" aria-label="Ram Classes Logo">RC</div>
-                <h1 class="text-2xl font-bold text-gray-800">Ram Classes</h1>
-            </div>
-            <nav class="hidden md:flex space-x-8">
-                <a href="#home" class="text-gray-800 hover:text-yellow-600 font-medium transition duration-300">Home</a>
-                <a href="#about" class="text-gray-800 hover:text-yellow-600 font-medium transition duration-300">About</a>
-                <a href="#features" class="text-gray-800 hover:text-yellow-600 font-medium transition duration-300">Why Us</a>
-                <a href="#subjects" class="text-gray-800 hover:text-yellow-600 font-medium transition duration-300">Subjects</a>
-                <a href="#testimonials" class="text-gray-800 hover:text-yellow-600 font-medium transition duration-300">Reviews</a>
-                <a href="#contact" class="text-gray-800 hover:text-yellow-600 font-medium transition duration-300">Contact</a>
-            </nav>
-            <button id="menu-toggle" class="md:hidden text-gray-800 focus:outline-none" aria-label="Toggle navigation menu">
-                <i class="fas fa-bars text-2xl"></i>
-            </button>
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-main" data-reveal>
+          <span class="eyebrow"><i class="fa-solid fa-graduation-cap"></i>Offline Coaching in Jalgaon</span>
+          <h1>Bachpan Ki Padhai, Future Ki Tayari</h1>
+          <p>
+            Ram Classes supports Class 1 to 5 students with clear concept teaching,
+            personal attention, and a child-friendly learning environment.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://forms.gle/ZHbJAYeUfUukRsT97" target="_blank" rel="noopener noreferrer">Apply Now</a>
+            <a class="btn btn-outline" href="https://maps.app.goo.gl/yp3jACRTdXit84bf8" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-map-location-dot"></i>Open Google Maps
+            </a>
+          </div>
+          <div class="stats">
+            <div class="stat"><strong>5+</strong>Years Experience</div>
+            <div class="stat"><strong>95%</strong>Parent Satisfaction</div>
+            <div class="stat"><strong>10+</strong>Subjects</div>
+          </div>
         </div>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="mobile-menu md:hidden bg-white shadow-md">
-            <div class="container mx-auto px-4 py-3 flex flex-col">
-                <a href="#home" class="py-3 text-gray-800 hover:text-yellow-600 border-b border-gray-100 transition duration-300">Home</a>
-                <a href="#about" class="py-3 text-gray-800 hover:text-yellow-600 border-b border-gray-100 transition duration-300">About</a>
-                <a href="#features" class="py-3 text-gray-800 hover:text-yellow-600 border-b border-gray-100 transition duration-300">Why Us</a>
-                <a href="#subjects" class="py-3 text-gray-800 hover:text-yellow-600 border-b border-gray-100 transition duration-300">Subjects</a>
-                <a href="#testimonials" class="py-3 text-gray-800 hover:text-yellow-600 border-b border-gray-100 transition duration-300">Reviews</a>
-                <a href="#contact" class="py-3 text-gray-800 hover:text-yellow-600 transition duration-300">Contact</a>
-            </div>
+        <div class="hero-side">
+          <article class="hero-card" data-reveal>
+            <h3>Teacher: Vaishali Patil</h3>
+            <p>5 years of teaching experience and former teacher at Shradashram School.</p>
+          </article>
+          <article class="hero-card" data-reveal>
+            <h3>Focused On Foundation</h3>
+            <p>Concept-first learning for stronger school performance and confidence.</p>
+          </article>
+          <article class="hero-card" data-reveal>
+            <h3>Small-Class Attention</h3>
+            <p>Each child receives individualized support and regular progress tracking.</p>
+          </article>
         </div>
-    </header>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero text-white py-32">
-        <div class="container mx-auto px-4 text-center">
-            <h1 class="text-4xl md:text-6xl font-bold mb-6 animate__animated animate__fadeInDown">Bachpan Ki Padhai, Future Ki Tayari</h1>
-            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto animate__animated animate__fadeIn animate__delay-1s">Quality education for classes 1-5 in a nurturing environment that helps your child be at their best.</p>
-            <div class="flex flex-col sm:flex-row justify-center gap-4 animate__animated animate__fadeInUp animate__delay-1s">
-                <a href="https://forms.gle/ZHbJAYeUfUukRsT97" target="_blank" class="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg">
-                    Apply Now
-                </a>
-                <a href="https://maps.app.goo.gl/yp3jACRTdXit84bf8" target="_blank" class="bg-white hover:bg-gray-100 text-gray-900 font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg">
-                    <i class="fas fa-map-marker-alt mr-2"></i> Get Directions
-                </a>
-            </div>
-            <div class="mt-16 animate__animated animate__fadeIn animate__delay-2s">
-                <a href="#about" class="text-white hover:text-yellow-300 transition duration-300">
-                    <i class="fas fa-chevron-down text-3xl floating"></i>
-                </a>
-            </div>
-        </div>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="py-20 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-col md:flex-row items-center">
-                <div class="md:w-1/2 mb-12 md:mb-0 md:pr-8 animate__animated animate__fadeInLeft">
-                    <div class="relative">
-                        <img src="https://media.istockphoto.com/id/1151224308/photo/teachers-with-children-learning-at-preschool.jpg?s=612x612&w=0&k=20&c=8DTKc4VYvTuPddcrgoCYBH9hjKQdV5qzkgg0nOEhuoo=" alt="Indian classroom" class="rounded-lg shadow-xl w-full">
-                        <div class="absolute -bottom-5 -right-5 bg-yellow-500 p-4 rounded-lg shadow-lg">
-                            <div class="text-white text-2xl font-bold">
-                                <span class="block text-4xl">5+</span> Years Experience
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="md:w-1/2 animate__animated animate__fadeInRight">
-                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">About Ram Classes</h2>
-                    <p class="text-gray-600 mb-6 text-lg">We provide affordable, quality education for students from class 1 to 5 in Jalgaon. Our focus is on building strong foundations for lifelong learning.</p>
-                    <div class="bg-yellow-50 p-6 rounded-lg mb-8 border-l-4 border-yellow-500">
-                        <div class="flex items-center mb-4">
-                            <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-2xl">
-                                <i class="fas fa-chalkboard-teacher"></i>
-                            </div>
-                            <div class="ml-4">
-                                <h3 class="font-bold text-gray-800 text-xl">Faculty: Vaishali Patil</h3>
-                                <p class="text-gray-600">5 years teaching experience</p>
-                                <p class="text-gray-600">Former teacher at Shradashram School</p>
-                            </div>
-                        </div>
-                        <p class="text-gray-700 italic">"Every child has unique potential. My approach focuses on identifying and nurturing each student's strengths while making learning enjoyable."</p>
-                    </div>
-                    <div class="flex flex-wrap gap-4">
-                        <div class="bg-gray-100 px-4 py-2 rounded-full flex items-center">
-                            <i class="fas fa-check-circle text-yellow-500 mr-2"></i>
-                            <span>Personal Attention</span>
-                        </div>
-                        <div class="bg-gray-100 px-4 py-2 rounded-full flex items-center">
-                            <i class="fas fa-check-circle text-yellow-500 mr-2"></i>
-                            <span>Interactive Learning</span>
-                        </div>
-                        <div class="bg-gray-100 px-4 py-2 rounded-full flex items-center">
-                            <i class="fas fa-check-circle text-yellow-500 mr-2"></i>
-                            <span>Regular Assessments</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section id="about">
+      <div class="container">
+        <div class="section-top" data-reveal>
+          <h2>About Ram Classes</h2>
+          <p class="section-sub">Affordable, quality tuition for primary classes with practical and engaging classroom sessions.</p>
         </div>
+        <div class="about-grid">
+          <div class="panel" data-reveal>
+            <img
+              class="about-photo"
+              src="https://media.istockphoto.com/id/1151224308/photo/teachers-with-children-learning-at-preschool.jpg?s=612x612&w=0&k=20&c=8DTKc4VYvTuPddcrgoCYBH9hjKQdV5qzkgg0nOEhuoo="
+              alt="Teacher with students in classroom"
+              loading="lazy"
+            />
+          </div>
+          <div class="panel" data-reveal>
+            <h3>Learning Approach</h3>
+            <p class="section-sub" style="margin-top:0.5rem;">
+              Every child has unique potential. The classroom approach identifies each
+              student's strengths and makes learning enjoyable and effective.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Personal Attention</span>
+              <span class="chip">Interactive Learning</span>
+              <span class="chip">Regular Assessments</span>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Features Section -->
-    <section id="features" class="py-20 bg-gray-50">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Why Choose Ram Classes?</h2>
-                <p class="text-gray-600 max-w-2xl mx-auto">We provide a learning environment that nurtures young minds and prepares them for future success.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="feature-card bg-white p-8 rounded-lg shadow-md text-center">
-                    <div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-6">
-                        <i class="fas fa-rupee-sign"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-3">Affordable Fees</h3>
-                    <p class="text-gray-600">Quality education shouldn't be expensive. We keep our fees reasonable to make good education accessible to all.</p>
-                    <div class="mt-6">
-                        <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
-                            <div class="h-full bg-yellow-500 rounded-full" style="width: 95%"></div>
-                        </div>
-                        <p class="text-sm text-gray-500 mt-2">95% parent satisfaction</p>
-                    </div>
-                </div>
-                <div class="feature-card bg-white p-8 rounded-lg shadow-md text-center">
-                    <div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-6">
-                        <i class="fas fa-book-open"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-3">Strong Foundation</h3>
-                    <p class="text-gray-600">We focus on core concepts that build a strong academic foundation for higher classes and competitive exams.</p>
-                    <div class="mt-6">
-                        <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
-                            <div class="h-full bg-yellow-500 rounded-full" style="width: 90%"></div>
-                        </div>
-                        <p class="text-sm text-gray-500 mt-2">90% concept clarity</p>
-                    </div>
-                </div>
-                <div class="feature-card bg-white p-8 rounded-lg shadow-md text-center">
-                    <div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-6">
-                        <i class="fas fa-child"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-3">Child-Centric Approach</h3>
-                    <p class="text-gray-600">Learning methods tailored to how children learn best, making education engaging and effective.</p>
-                    <div class="mt-6">
-                        <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
-                            <div class="h-full bg-yellow-500 rounded-full" style="width: 98%"></div>
-                        </div>
-                        <p class="text-sm text-gray-500 mt-2">98% student engagement</p>
-                    </div>
-                </div>
-            </div>
+    <section id="highlights">
+      <div class="container">
+        <div class="section-top" data-reveal>
+          <h2>Why Choose Ram Classes</h2>
+          <p class="section-sub">Built for young learners with strong basics, clear teaching, and affordable fees.</p>
         </div>
+        <div class="cards">
+          <article class="card" data-reveal>
+            <div class="icon-wrap"><i class="fas fa-rupee-sign"></i></div>
+            <h3>Affordable Fees</h3>
+            <p>Quality education remains accessible to families across Jalgaon.</p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="icon-wrap"><i class="fas fa-book-open"></i></div>
+            <h3>Strong Foundation</h3>
+            <p>Core concept clarity that helps students perform better in school.</p>
+          </article>
+          <article class="card" data-reveal>
+            <div class="icon-wrap"><i class="fas fa-child"></i></div>
+            <h3>Child-Centric Method</h3>
+            <p>Learning is designed around how children understand and remember.</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Subjects Section -->
-    <section id="subjects" class="py-20 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Subjects</h2>
-                <p class="text-gray-600 max-w-2xl mx-auto">Comprehensive coverage of all core subjects with innovative teaching methods.</p>
-            </div>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-                <div class="text-center">
-                    <div class="subject-icon w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-4">
-                        <i class="fas fa-calculator"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Mathematics</h3>
-                    <p class="text-gray-600">Building strong numerical foundations</p>
-                </div>
-                <div class="text-center">
-                    <div class="subject-icon w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-4">
-                        <i class="fas fa-book"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">English</h3>
-                    <p class="text-gray-600">Developing language and communication skills</p>
-                </div>
-                <div class="text-center">
-                    <div class="subject-icon w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-4">
-                        <i class="fas fa-globe-asia"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">EVS/Science</h3>
-                    <p class="text-gray-600">Exploring the world around us</p>
-                </div>
-                <div class="text-center">
-                    <div class="subject-icon w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-4">
-                        <i class="fas fa-landmark"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Social Studies</h3>
-                    <p class="text-gray-600">Understanding our society and history</p>
-                </div>
-                <div class="text-center">
-                    <div class="subject-icon w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-4">
-                        <i class="fas fa-language"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Hindi</h3>
-                    <p class="text-gray-600">Mastering our national language</p>
-                </div>
-                <div class="text-center">
-                    <div class="subject-icon w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-4">
-                        <i class="fas fa-language"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Marathi</h3>
-                    <p class="text-gray-600">Learning our regional language</p>
-                </div>
-                <div class="text-center">
-                    <div class="subject-icon w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-4">
-                        <i class="fas fa-paint-brush"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Drawing</h3>
-                    <p class="text-gray-600">Creative expression through art</p>
-                </div>
-                <div class="text-center">
-                    <div class="subject-icon w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-3xl mx-auto mb-4">
-                        <i class="fas fa-music"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-gray-800 mb-2">Music</h3>
-                    <p class="text-gray-600">Introduction to rhythm and melody</p>
-                </div>
-            </div>
-            <div class="mt-12 bg-yellow-50 rounded-lg p-8">
-                <div class="flex flex-col md:flex-row items-center">
-                    <div class="md:w-1/2 mb-6 md:mb-0">
-                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Our Teaching Methodology</h3>
-                        <p class="text-gray-600 mb-4">We combine traditional teaching methods with modern pedagogical approaches to create an optimal learning experience.</p>
-                        <ul class="space-y-2">
-                            <li class="flex items-start">
-                                <i class="fas fa-check text-yellow-500 mt-1 mr-2"></i>
-                                <span>Interactive classroom sessions</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-check text-yellow-500 mt-1 mr-2"></i>
-                                <span>Regular assessments and feedback</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-check text-yellow-500 mt-1 mr-2"></i>
-                                <span>Visual and practical learning aids</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="md:w-1/2">
-                        <div class="bg-white p-6 rounded-lg shadow-md">
-                            <div class="flex items-center mb-4">
-                                <div class="w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center text-white text-xl mr-4">
-                                    <i class="fas fa-chart-line"></i>
-                                </div>
-                                <h4 class="font-bold text-gray-800">Student Progress Tracking</h4>
-                            </div>
-                            <p class="text-gray-600 mb-4">We maintain detailed progress reports for each student and share them regularly with parents.</p>
-                            <div class="flex justify-between text-sm text-gray-500 mb-2">
-                                <span>Concept Understanding</span>
-                                <span>85%</span>
-                            </div>
-                            <div class="h-2 bg-gray-200 rounded-full mb-4">
-                                <div class="h-full bg-yellow-500 rounded-full" style="width: 85%"></div>
-                            </div>
-                            <div class="flex justify-between text-sm text-gray-500 mb-2">
-                                <span>Homework Completion</span>
-                                <span>92%</span>
-                            </div>
-                            <div class="h-2 bg-gray-200 rounded-full mb-4">
-                                <div class="h-full bg-yellow-500 rounded-full" style="width: 92%"></div>
-                            </div>
-                            <div class="flex justify-between text-sm text-gray-500 mb-2">
-                                <span>Class Participation</span>
-                                <span>88%</span>
-                            </div>
-                            <div class="h-2 bg-gray-200 rounded-full">
-                                <div class="h-full bg-yellow-500 rounded-full" style="width: 88%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <section id="subjects">
+      <div class="container">
+        <div class="section-top" data-reveal>
+          <h2>Subjects Covered</h2>
+          <p class="section-sub">Comprehensive support for primary school academics and creativity.</p>
         </div>
+        <div class="subjects">
+          <div class="subject" data-reveal><i class="fas fa-calculator"></i>Mathematics</div>
+          <div class="subject" data-reveal><i class="fas fa-book"></i>English</div>
+          <div class="subject" data-reveal><i class="fas fa-globe-asia"></i>EVS / Science</div>
+          <div class="subject" data-reveal><i class="fas fa-landmark"></i>Social Studies</div>
+          <div class="subject" data-reveal><i class="fas fa-language"></i>Hindi</div>
+          <div class="subject" data-reveal><i class="fas fa-language"></i>Marathi</div>
+          <div class="subject" data-reveal><i class="fas fa-paint-brush"></i>Drawing</div>
+          <div class="subject" data-reveal><i class="fas fa-music"></i>Music</div>
+        </div>
+      </div>
     </section>
 
-    <!-- Testimonials Section -->
-    <section id="testimonials" class="py-20 bg-gray-50">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">What Parents Say</h2>
-                <p class="text-gray-600 max-w-2xl mx-auto">Hear from parents whose children have benefited from our teaching approach.</p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="testimonial-card bg-white p-6 rounded-lg shadow-sm">
-                    <div class="flex items-center mb-4">
-                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 text-xl mr-4">
-                            <i class="fas fa-user"></i>
-                        </div>
-                        <div>
-                            <div class="text-yellow-500 mb-1">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="text-gray-600 text-sm">Parent of Class 3 student</p>
-                        </div>
-                    </div>
-                    <p class="text-gray-700 mb-4">"My child's reading skills have improved dramatically since joining Ram Classes. The individual attention makes all the difference."</p>
-                    <div class="text-right">
-                        <i class="fas fa-quote-right text-yellow-500 opacity-30"></i>
-                    </div>
-                </div>
-                <div class="testimonial-card bg-white p-6 rounded-lg shadow-sm">
-                    <div class="flex items-center mb-4">
-                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 text-xl mr-4">
-                            <i class="fas fa-user"></i>
-                        </div>
-                        <div>
-                            <div class="text-yellow-500 mb-1">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                            </div>
-                            <p class="text-gray-600 text-sm">Parent of Class 5 student</p>
-                        </div>
-                    </div>
-                    <p class="text-gray-700 mb-4">"The affordable fees and quality teaching at Ram Classes helped my daughter score 95% in her final exams. Highly recommended!"</p>
-                    <div class="text-right">
-                        <i class="fas fa-quote-right text-yellow-500 opacity-30"></i>
-                    </div>
-                </div>
-                <div class="testimonial-card bg-white p-6 rounded-lg shadow-sm">
-                    <div class="flex items-center mb-4">
-                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center text-gray-500 text-xl mr-4">
-                            <i class="fas fa-user"></i>
-                        </div>
-                        <div>
-                            <div class="text-yellow-500 mb-1">
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star"></i>
-                                <i class="fas fa-star-half-alt"></i>
-                            </div>
-                            <p class="text-gray-600 text-sm">Parent of Class 1 student</p>
-                        </div>
-                    </div>
-                    <p class="text-gray-700 mb-4">"My son used to hate going to school, but now he looks forward to his classes at Ram Classes. The teaching methods make learning fun."</p>
-                    <div class="text-right">
-                        <i class="fas fa-quote-right text-yellow-500 opacity-30"></i>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Testimonial Carousel -->
-            <div class="mt-16 relative">
-                <div class="testimonial-slider overflow-hidden">
-                    <div class="flex transition-transform duration-300 ease-in-out" id="testimonial-slides">
-                        <div class="w-full flex-shrink-0 px-4">
-                            <div class="bg-white p-8 rounded-lg shadow-md text-center max-w-3xl mx-auto">
-                                <div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-2xl mx-auto mb-6">
-                                    <i class="fas fa-quote-left"></i>
-                                </div>
-                                <p class="text-gray-700 text-lg mb-6">"The transformation in my child's learning attitude after joining Ram Classes has been remarkable. The teachers are patient and know exactly how to make concepts clear for young minds."</p>
-                                <div class="text-yellow-500 mb-2">
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                </div>
-                                <p class="font-bold text-gray-800">Mrs. Sharma</p>
-                                <p class="text-gray-600 text-sm">Parent of Class 4 student</p>
-                            </div>
-                        </div>
-                        <div class="w-full flex-shrink-0 px-4">
-                            <div class="bg-white p-8 rounded-lg shadow-md text-center max-w-3xl mx-auto">
-                                <div class="w-20 h-20 bg-yellow-100 rounded-full flex items-center justify-center text-yellow-600 text-2xl mx-auto mb-6">
-                                    <i class="fas fa-quote-left"></i>
-                                </div>
-                                <p class="text-gray-700 text-lg mb-6">"I appreciate the regular updates and feedback from Ram Classes. It's clear they genuinely care about each student's progress. My daughter's grades have improved significantly."</p>
-                                <div class="text-yellow-500 mb-2">
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                    <i class="fas fa-star"></i>
-                                </div>
-                                <p class="font-bold text-gray-800">Mr. Patel</p>
-                                <p class="text-gray-600 text-sm">Parent of Class 2 student</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <button class="absolute left-0 top-1/2 transform -translate-y-1/2 bg-white p-2 rounded-full shadow-md text-yellow-500 hover:text-yellow-600 focus:outline-none" id="prev-testimonial">
-                    <i class="fas fa-chevron-left"></i>
-                </button>
-                <button class="absolute right-0 top-1/2 transform -translate-y-1/2 bg-white p-2 rounded-full shadow-md text-yellow-500 hover:text-yellow-600 focus:outline-none" id="next-testimonial">
-                    <i class="fas fa-chevron-right"></i>
-                </button>
-                <div class="flex justify-center mt-6 space-x-2">
-                    <button class="w-3 h-3 rounded-full bg-gray-300 focus:outline-none testimonial-dot active" data-index="0"></button>
-                    <button class="w-3 h-3 rounded-full bg-gray-300 focus:outline-none testimonial-dot" data-index="1"></button>
-                </div>
-            </div>
+    <section id="reviews">
+      <div class="container">
+        <div class="section-top" data-reveal>
+          <h2>What Parents Say</h2>
+          <p class="section-sub">Real feedback from families of students enrolled in Ram Classes.</p>
         </div>
+        <div class="testimonial-row">
+          <article class="quote" data-reveal>
+            "My child's reading skills have improved dramatically since joining Ram Classes. The individual attention makes all the difference."
+            <p class="meta">Parent of Class 3 student</p>
+          </article>
+          <article class="quote" data-reveal>
+            "The affordable fees and quality teaching helped my daughter score 95% in final exams. Highly recommended."
+            <p class="meta">Parent of Class 5 student</p>
+          </article>
+          <article class="quote" data-reveal>
+            "My son now looks forward to classes. The teaching methods make learning fun."
+            <p class="meta">Parent of Class 1 student</p>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Stats Section -->
-    <section class="py-16 bg-yellow-500 text-white">
-        <div class="container mx-auto px-4">
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-8 text-center">
-                <div class="animate__animated animate__fadeInUp">
-                    <div class="text-4xl md:text-5xl font-bold mb-2">5+</div>
-                    <p class="text-lg">Years Experience</p>
-                </div>
-                <div class="animate__animated animate__fadeInUp animate__delay-1s">
-                    <div class="text-4xl md:text-5xl font-bold mb-2">95%</div>
-                    <p class="text-lg">Satisfaction Rate</p>
-                </div>
-                <div class="animate__animated animate__fadeInUp animate__delay-2s">
-                    <div class="text-4xl md:text-5xl font-bold mb-2">10+</div>
-                    <p class="text-lg">Subjects Covered</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    <section id="location">
+      <div class="container contact-grid">
+        <article class="panel address-block" data-reveal>
+          <h2>Visit Ram Classes</h2>
+          <p>
+            Plot No. 26, Gat No. 101/2<br />
+            Mundadanagar, Jalgaon
+          </p>
+          <a class="btn" style="background: var(--brand); color:#fff;" href="https://maps.app.goo.gl/yp3jACRTdXit84bf8" target="_blank" rel="noopener noreferrer">
+            <i class="fas fa-diamond-turn-right"></i>Directions on Google Maps
+          </a>
 
-    <!-- CTA Section -->
-    <section class="py-20 bg-white">
-        <div class="container mx-auto px-4 text-center">
-            <div class="max-w-4xl mx-auto bg-gradient-to-r from-yellow-400 to-yellow-500 rounded-2xl p-8 md:p-12 shadow-lg animate__animated animate__pulse animate__infinite animate__slower">
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">Ready to give your child the best start?</h2>
-                <p class="text-xl text-gray-900 mb-8">Limited seats available. Enroll now to secure your child's spot.</p>
-                <a href="https://forms.gle/ZHbJAYeUfUukRsT97" target="_blank" class="inline-block bg-white hover:bg-gray-100 text-gray-900 font-bold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-lg">
-                    Apply Now
-                </a>
-                <p class="text-gray-800 mt-6 text-sm">Admission process includes a free demo class and assessment</p>
-            </div>
-        </div>
-    </section>
+          <div class="map-switch" role="tablist" aria-label="Map mode switch">
+            <button id="embed-btn" class="map-btn active" type="button">Embedded Map</button>
+            <button id="link-btn" class="map-btn" type="button">Open in Google Maps</button>
+          </div>
 
-    <!-- Contact Section -->
-    <section id="contact" class="py-20 bg-gray-50">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-col md:flex-row">
-                <div class="md:w-1/2 mb-12 md:mb-0 md:pr-8">
-                    <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">Contact Us</h2>
-                    <div class="mb-8">
-                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Address</h3>
-                        <p class="text-gray-600 mb-6">Plot No. 26, Gat No. 101/2
-                            <br>Mundadanagar, Jalgaon</p>
-                        <a href="https://maps.app.goo.gl/yp3jACRTdXit84bf8" target="_blank" class="inline-flex items-center text-yellow-600 hover:text-yellow-700 font-medium">
-                            <i class="fas fa-map-marker-alt mr-2"></i> View on Map
-                        </a>
-                    </div>
-                    <div class="mb-8">
-                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Contact Details</h3>
-                        <div class="flex items-center mb-3">
-                            <i class="fas fa-phone-alt text-yellow-500 mr-3"></i>
-                            <a href="tel:9699067687" class="text-gray-600 hover:text-yellow-600">9699067687</a>
-                        </div>
-                        <div class="flex items-center">
-                            <i class="fas fa-envelope text-yellow-500 mr-3"></i>
-                            <a href="mailto:atharvakp0@gmail.com" class="text-gray-600 hover:text-yellow-600">atharvakp0@gmail.com</a>
-                        </div>
-                    </div>
-                    <div>
-                        <h3 class="text-xl font-semibold text-gray-800 mb-4">Follow Us</h3>
-                        <div class="flex space-x-4">
-                            <a href="https://www.facebook.com/people/Ram-classes/61576001515856/" class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 hover:bg-yellow-500 hover:text-white transition duration-300">
-                                <i class="fab fa-facebook-f"></i>
-                            </a>
-                            <a href="https://www.instagram.com/ramclassesjalgaon/" class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 hover:bg-yellow-500 hover:text-white transition duration-300">
-                                <i class="fab fa-instagram"></i>
-                            </a>
-                            <a href="https://wa.link/pxmez5" class="w-10 h-10 bg-gray-200 rounded-full flex items-center justify-center text-gray-700 hover:bg-yellow-500 hover:text-white transition duration-300">
-                                <i class="fab fa-whatsapp"></i>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div class="md:w-1/2">
-                    <div class="bg-white p-8 rounded-lg shadow-md">
-                        <h3 class="text-2xl font-semibold text-gray-800 mb-6">Have questions?</h3>
-                        <form id="contactForm">
-                            <div class="mb-4">
-                                <input type="text" id="name" placeholder="Your Name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500" required>
-                            </div>
-                            <div class="mb-4">
-                                <input type="tel" id="phone" placeholder="Phone Number" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500" required>
-                            </div>
-                            <div class="mb-4">
-                                <select id="class" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500" required>
-                                    <option value="">Select Class</option>
-                                    <option value="1">Class 1</option>
-                                    <option value="2">Class 2</option>
-                                    <option value="3">Class 3</option>
-                                    <option value="4">Class 4</option>
-                                    <option value="5">Class 5</option>
-                                </select>
-                            </div>
-                            <div class="mb-6">
-                                <textarea id="message" placeholder="Your Message" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-yellow-500" rows="4" required></textarea>
-                            </div>
-                            <button type="submit" class="w-full bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-6 rounded-lg transition duration-300 transform hover:scale-[1.02]">
-                                Send Message
-                            </button>
-                        </form>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+          <p class="map-note" id="map-note">
+            Map link mode is active. Use the Directions button above to open Google Maps.
+          </p>
 
-    <!-- Map Section -->
-    <div class="h-96 w-full">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d465.60076759560536!2d75.54271019739092!3d21.000406661797115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd90fe55fcb089b%3A0x9d104ad0a2ec7251!2sRam%20classes%20Jalgaon!5e0!3m2!1sen!2sin!4v1747844641851!5m2!1sen!2sin"
-        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          <div class="socials">
+            <a href="https://www.facebook.com/people/Ram-classes/61576001515856/" aria-label="Facebook" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/ramclassesjalgaon/" aria-label="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.link/pxmez5" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </article>
+
+        <article class="panel" data-reveal>
+          <iframe
+            id="map-frame"
+            class="map-frame"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d465.60076759560536!2d75.54271019739092!3d21.000406661797115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd90fe55fcb089b%3A0x9d104ad0a2ec7251!2sRam%20classes%20Jalgaon!5e0!3m2!1sen!2sin!4v1747844641851!5m2!1sen!2sin"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ram Classes Location"
+            allowfullscreen
+          ></iframe>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Ram Classes. All rights reserved.</p>
     </div>
+  </footer>
 
-    <!-- Footer -->
-    <footer class="bg-gray-800 text-white py-12">
-        <div class="container mx-auto px-4">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-                <div>
-                    <div class="flex items-center mb-4">
-                        <div class="w-12 h-12 bg-yellow-500 rounded-full flex items-center justify-center text-white font-bold text-lg mr-3" aria-label="Ram Classes Logo">RC</div>
-                        <h2 class="text-xl font-bold">Ram Classes</h2>
-                    </div>
-                    <p class="text-gray-400 mb-4">Bachpan Ki Padhai, Future Ki Tayari</p>
-                    <p class="text-gray-400 text-sm">Providing quality education since 2019.</p>
-                </div>
-                <div>
-                    <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
-                    <ul class="space-y-2">
-                        <li><a href="#home" class="text-gray-400 hover:text-yellow-500 transition duration-300">Home</a></li>
-                        <li><a href="#about" class="text-gray-400 hover:text-yellow-500 transition duration-300">About Us</a></li>
-                        <li><a href="#features" class="text-gray-400 hover:text-yellow-500 transition duration-300">Why Choose Us</a></li>
-                        <li><a href="#testimonials" class="text-gray-400 hover:text-yellow-500 transition duration-300">Testimonials</a></li>
-                        <li><a href="#contact" class="text-gray-400 hover:text-yellow-500 transition duration-300">Contact</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="text-lg font-semibold mb-4">Classes</h3>
-                    <ul class="space-y-2">
-                        <li><a href="#" class="text-gray-400 hover:text-yellow-500 transition duration-300">Class 1</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-yellow-500 transition duration-300">Class 2</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-yellow-500 transition duration-300">Class 3</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-yellow-500 transition duration-300">Class 4</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-yellow-500 transition duration-300">Class 5</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h3 class="text-lg font-semibold mb-4">Contact Info</h3>
-                    <ul class="space-y-2 text-gray-400">
-                        <li class="flex items-start">
-                            <i class="fas fa-map-marker-alt mt-1 mr-3 text-yellow-500"></i>
-                            <span>Plot No. 26, Gat No. 101/2, Mundadanagar, Jalgaon</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-phone-alt mt-1 mr-3 text-yellow-500"></i>
-                            <span>9699067687</span>
-                        </li>
-                        <li class="flex items-start">
-                            <i class="fas fa-envelope mt-1 mr-3 text-yellow-500"></i>
-                            <span>atharvakp0@gmail.com</span>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400 text-sm">
-                <p>&copy; 2025 Ram Classes. All rights reserved.</p>
-                <div class="scroll-banner">
-                    <h1>📚 Ram Classes  – Offline Coaching in Jalgaon for Class 1st to 5th 🏫✨</h1>
-                    <h1>📚 Ram Classes jalgaon - Bachpan Ki Padhai, Future Ki Tayari 🏫✨</h1>
+  <script>
+    const menuToggle = document.getElementById("menu-toggle");
+    const mobileNav = document.getElementById("mobile-nav");
+    const mobileLinks = document.querySelectorAll(".mobile-nav a");
 
-                </div>
-            </div>
-    </footer>
+    menuToggle.addEventListener("click", () => {
+      mobileNav.classList.toggle("show");
+    });
 
-    <script>
-        // Mobile Menu Toggle
-        const menuToggle = document.getElementById('menu-toggle');
-        const mobileMenu = document.getElementById('mobile-menu');
-        
-        menuToggle.addEventListener('click', function() {
-            mobileMenu.classList.toggle('active');
+    mobileLinks.forEach((link) => {
+      link.addEventListener("click", () => mobileNav.classList.remove("show"));
+    });
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
         });
-        
-        // Close mobile menu when clicking on a link
-        const mobileLinks = document.querySelectorAll('#mobile-menu a');
-        mobileLinks.forEach(link => {
-            link.addEventListener('click', function() {
-                mobileMenu.classList.remove('active');
-            });
-        });
-        
-        // Smooth scrolling for anchor links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-        
-        // Scroll progress bar
-        window.onsscroll = function() {
-            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-            const scrolled = (winScroll / height) * 100;
-            document.getElementById("progressBar").style.width = scrolled + "%";
-            
-            // Back to top button
-            const backToTop = document.getElementById('backToTop');
-            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
-                backToTop.classList.add('active');
-            } else {
-                backToTop.classList.remove('active');
-            }
-        };
-        
-        // Back to top button
-        document.getElementById('backToTop').addEventListener('click', function() {
-            window.scrollTo({
-                top: 0,
-                behavior: 'smooth'
-            });
-        });
-        
-        // Testimonial slider
-        let currentSlide = 0;
-        const slides = document.querySelectorAll('#testimonial-slides > div');
-        const dots = document.querySelectorAll('.testimonial-dot');
-        
-        function showSlide(index) {
-            const slider = document.getElementById('testimonial-slides');
-            slider.style.transform = `translateX(-${index * 100}%)`;
-            
-            // Update dots
-            dots.forEach((dot, i) => {
-                if (i === index) {
-                    dot.classList.add('bg-yellow-500');
-                    dot.classList.remove('bg-gray-300');
-                } else {
-                    dot.classList.add('bg-gray-300');
-                    dot.classList.remove('bg-yellow-500');
-                }
-            });
-        }
-        
-        document.getElementById('next-testimonial').addEventListener('click', function() {
-            currentSlide = (currentSlide + 1) % slides.length;
-            showSlide(currentSlide);
-        });
-        
-        document.getElementById('prev-testimonial').addEventListener('click', function() {
-            currentSlide = (currentSlide - 1 + slides.length) % slides.length;
-            showSlide(currentSlide);
-        });
-        
-        // Dot navigation
-        dots.forEach(dot => {
-            dot.addEventListener('click', function() {
-                currentSlide = parseInt(this.getAttribute('data-index'));
-                showSlide(currentSlide);
-            });
-        });
-        
-        // Auto slide change
-        setInterval(() => {
-            currentSlide = (currentSlide + 1) % slides.length;
-            showSlide(currentSlide);
-        }, 5000);
-        
-        // Form submission - redirect to email client
-        document.getElementById('contactForm').addEventListener('submit', function(e) {
-            e.preventDefault();
-            
-            const name = document.getElementById('name').value;
-            const phone = document.getElementById('phone').value;
-            const studentClass = document.getElementById('class').value;
-            const message = document.getElementById('message').value;
-            
-            const subject = `Enquiry for Ram Classes - ${name}`;
-            const body = `Name: ${name}%0D%0APhone: ${phone}%0D%0AClass: ${studentClass}%0D%0AMessage: ${message}`;
-            
-            window.location.href = `mailto:atharvakp0@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-        });
-    </script>
+      },
+      { threshold: 0.14 }
+    );
+
+    document.querySelectorAll("[data-reveal]").forEach((el) => observer.observe(el));
+
+    const embedBtn = document.getElementById("embed-btn");
+    const linkBtn = document.getElementById("link-btn");
+    const mapFrame = document.getElementById("map-frame");
+    const mapNote = document.getElementById("map-note");
+
+    embedBtn.addEventListener("click", () => {
+      embedBtn.classList.add("active");
+      linkBtn.classList.remove("active");
+      mapFrame.style.display = "block";
+      mapNote.style.display = "none";
+    });
+
+    linkBtn.addEventListener("click", () => {
+      linkBtn.classList.add("active");
+      embedBtn.classList.remove("active");
+      mapFrame.style.display = "none";
+      mapNote.style.display = "block";
+    });
+  </script>
 </body>
-
 </html>
